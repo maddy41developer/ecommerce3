@@ -1,18 +1,16 @@
-
-
 {
   "name": "api",
+  "homepage": "https://github.com/maddy41developer/ecommerce3.git",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://sivasanjay12.github.io/react_project",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
-"deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "axios": "^1.12.2",
